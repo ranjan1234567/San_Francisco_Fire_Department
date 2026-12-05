@@ -1,0 +1,12 @@
+﻿node_modules/
+.next/
+.gitattributes
+build/
+dist/
+out/
+*.log
+.DS_Store
+.env.local
+.vercel
+.env.local
+.env.local 
